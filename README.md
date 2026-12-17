@@ -1,16 +1,20 @@
-## Hi there 👋
+# Salut, je suis Mohamed Moustapha 👋
 
-<!--
-**MohamedMoustapha5/MohamedMoustapha5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur Full-Stack basé à Douala, Cameroun. Je crée des applications web et mobiles chez **DAG**.
 
-Here are some ideas to get you started:
+### Ce que je fais
+- Applications web avec React, Laravel et Inertia
+- Applications mobiles avec Flutter
+- Design graphique certifié : affiches, flyers, visuels réseaux sociaux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack technique
+`React` `Laravel` `Flutter` `Inertia.js` `MySQL` `PostgreSQL` `Tailwind CSS`
+
+### Projets en avant
+- **DAG** : Plateforme de services digitaux, formations et placement en entreprise
+- **AfriStock** : Gestion commerciale pour PME, Flutter + Laravel + PostgreSQL
+- **Cxentrix237** : App mobile de services client
+
+### Contact
+- Site : https://agencydag.com
+- LinkedIn : https://www.linkedin.com/in/mohamed-moustapha-3a638334b
